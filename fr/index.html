@@ -123,6 +123,12 @@ section{padding:120px 0}
 .plan li{padding:9px 0;border-top:1px solid var(--line)}.plan.feat li{border-color:#333}
 .plan .btn{margin-top:auto;text-align:center}
 .plan.feat .btn:hover{background:var(--cream);color:var(--ink)}
+.plan .from{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:18px}.plan .from+.price{margin-top:2px}.plan.feat .from{color:#b9b0a4}
+.partner{margin-top:18px;border:1px solid var(--ink);padding:36px 34px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;background:#fbf8f3}
+.partner h4{font-size:12px;letter-spacing:.3em;text-transform:uppercase;line-height:1.6}
+.partner .price{font-family:"Cormorant Garamond",serif;font-size:34px;margin:8px 0 10px}
+.partner p{font-size:15px;max-width:760px}
+@media(max-width:860px){.partner{grid-template-columns:1fr}}
 @media(max-width:1100px){.plans{grid-template-columns:repeat(2,1fr)}} @media(max-width:700px){.plans{grid-template-columns:1fr}}
 /* about */
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
@@ -385,19 +391,23 @@ section[id]{scroll-margin-top:68px}
    <p data-fr>Jusqu'à dix fois moins cher qu'un shooting classique. Chaque projet commence par un de vos produits mis en images gratuitement : ses 4 vues sur fond blanc et un visuel dans le décor de votre choix. Ces formules sont une base : nous construisons volontiers un accord sur mesure (volume, plusieurs collections, calendrier à l'année).</p>
   </div>
   <div class="plans">
-   <div class="plan feat"><h4 data-en>Product pages</h4><h4 data-fr>Fiches produit</h4><div class="price" data-en>€49</div><div class="price" data-fr>49 €</div><div class="per" data-en>excl. VAT · per product</div><div class="per" data-fr>HT · par produit</div>
+   <div class="plan feat"><h4 data-en>Product pages</h4><h4 data-fr>Fiches produit</h4><div class="from" data-en>From</div><div class="from" data-fr>À partir de</div><div class="price" data-en>€49</div><div class="price" data-fr>49 €</div><div class="per" data-en>excl. VAT · per product</div><div class="per" data-fr>HT · par produit</div>
     <ul><li data-en>4 views on a white background: front, back, side, detail</li><li data-fr>4 vues sur fond blanc : face, dos, profil, détail</li><li data-en>€39 per product from 20 products</li><li data-fr>39 € par produit dès 20 produits</li><li data-en>€29 per product from 50 products</li><li data-fr>29 € par produit dès 50 produits</li><li data-en>Delivered in 5 days</li><li data-fr>Livré en 5 jours</li></ul>
     <a class="btn" href="#contact"><span data-en>Try for free</span><span data-fr>Essai gratuit</span></a></div>
-   <div class="plan"><h4 data-en>Campaign · Discovery</h4><h4 data-fr>Campagne · Découverte</h4><div class="price" data-en>€890</div><div class="price" data-fr>890 €</div><div class="per" data-en>excl. VAT · one-off</div><div class="per" data-fr>HT · ponctuel</div>
+   <div class="plan"><h4 data-en>Campaign · Discovery</h4><h4 data-fr>Campagne · Découverte</h4><div class="from" data-en>From</div><div class="from" data-fr>À partir de</div><div class="price" data-en>€1,490</div><div class="price" data-fr>1 490 €</div><div class="per" data-en>excl. VAT · one-off</div><div class="per" data-fr>HT · ponctuel</div>
     <ul><li data-en>10 photos</li><li data-fr>10 photos</li><li data-en>3 vertical videos (8 s)</li><li data-fr>3 vidéos verticales (8 s)</li><li data-en>1 destination of your choice</li><li data-fr>1 destination au choix</li><li data-en>Delivered in 5 days</li><li data-fr>Livré en 5 jours</li></ul>
     <a class="btn dark" href="#contact"><span data-en>Start</span><span data-fr>Commencer</span></a></div>
-   <div class="plan"><h4 data-en>Campaign · Collection</h4><h4 data-fr>Campagne · Collection</h4><div class="price" data-en>€2,400</div><div class="price" data-fr>2 400 €</div><div class="per" data-en>excl. VAT · one-off</div><div class="per" data-fr>HT · ponctuel</div>
+   <div class="plan"><h4 data-en>Campaign · Collection</h4><h4 data-fr>Campagne · Collection</h4><div class="from" data-en>From</div><div class="from" data-fr>À partir de</div><div class="price" data-en>€3,900</div><div class="price" data-fr>3 900 €</div><div class="per" data-en>excl. VAT · one-off</div><div class="per" data-fr>HT · ponctuel</div>
     <ul><li data-en>30 photos</li><li data-fr>30 photos</li><li data-en>8 vertical videos (8 s)</li><li data-fr>8 vidéos verticales (8 s)</li><li data-en>3 destinations, on 3 continents if you like</li><li data-fr>3 destinations, sur 3 continents si vous voulez</li><li data-en>Up to 2 models</li><li data-fr>Jusqu'à 2 mannequins</li></ul>
     <a class="btn dark" href="#contact"><span data-en>Book a call</span><span data-fr>Parlons-en</span></a></div>
-   <div class="plan"><h4 data-en>Continuous collection</h4><h4 data-fr>Collection continue</h4><div class="price" data-en>€1,500</div><div class="price" data-fr>1 500 €</div><div class="per" data-en>excl. VAT · per month</div><div class="per" data-fr>HT · par mois</div>
+   <div class="plan"><h4 data-en>Continuous collection</h4><h4 data-fr>Collection continue</h4><div class="from" data-en>From</div><div class="from" data-fr>À partir de</div><div class="price" data-en>€2,500</div><div class="price" data-fr>2 500 €</div><div class="per" data-en>excl. VAT · per month</div><div class="per" data-fr>HT · par mois</div>
     <ul><li data-en>Up to 20 new products as product pages every month</li><li data-fr>Jusqu'à 20 nouveaux produits en fiches chaque mois</li><li data-en>10 campaign photos</li><li data-fr>10 photos de campagne</li><li data-en>3 vertical videos, a new destination every month</li><li data-fr>3 vidéos verticales, une nouvelle destination chaque mois</li><li data-en>Your dedicated model</li><li data-fr>Votre mannequin attitrée</li></ul>
     <a class="btn dark" href="#contact"><span data-en>Talk to us</span><span data-fr>Nous écrire</span></a></div>
   </div>
+  <div class="partner"><div><h4 data-en>Brand partnership</h4><h4 data-fr>Partenariat de marque</h4><div class="price" data-en>On quote</div><div class="price" data-fr>Sur devis</div>
+   <p data-en>For established and luxury houses: a model created for your brand and reserved for you alone, your product pages, a campaign every season, videos every month, a dedicated art director and priority delivery. Built around your collections and your calendar.</p>
+   <p data-fr>Pour les maisons établies et le luxe : une mannequin créée pour votre marque et réservée à vous seule, vos fiches produit, une campagne chaque saison, des vidéos chaque mois, un directeur artistique dédié et des livraisons prioritaires. Construit autour de vos collections et de votre calendrier.</p></div>
+   <a class="btn dark" href="#contact"><span data-en>Talk to us</span><span data-fr>Parlons-en</span></a></div>
  </div>
 </section>
 
@@ -433,7 +443,7 @@ section[id]{scroll-margin-top:68px}
 </footer>
 
 <script>
-const ASSET_V="202610042246";
+const ASSET_V="202612061945";
 const BOOKS={
  sofia:{name:"Sofia",imgs:["sofia-portrait","sofia-1","sofia-bijoux-cou","sofia-2","sofia-3","sofia-bijoux-mains","sofia-4","sofia-bijoux-montre","sofia-5","sofia-bijoux-oreille","sofia-maldives","sofia-heliport"],video:"../video/sofia-monaco.mp4"},
  elin:{name:"Elin",imgs:["elin-portrait","elin-1","elin-bijoux-cou","elin-2","elin-3","elin-bijoux-mains","elin-4","elin-bijoux-montre","elin-5","elin-bijoux-oreille","elin-ny","elin-alpes"],video:"../video/elin-monaco.mp4"},
